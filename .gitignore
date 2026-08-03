@@ -1,0 +1,37 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# Other
+.DS_Store.bak
+*.swp
+*.swo
+.prettierignore
+
+# Code graph / build tools
+.kiro*
+.next
+.codegraph/
+
+# Eval results (large JSON)
+documents/*-eval-results.json
+
+# Vector store (generated embeddings cache)
+vectordb/
