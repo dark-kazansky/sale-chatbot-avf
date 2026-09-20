@@ -1,4 +1,4 @@
-# MSB Sales Chatbot
+# Sales Chatbot
 cd frontend && npm run dev
 
 
